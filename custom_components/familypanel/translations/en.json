@@ -1,0 +1,43 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "This list is already connected.",
+      "reauth_successful": "The new code is saved."
+    },
+    "error": {
+      "cannot_connect": "Family Panel does not answer, or your account cannot change the shopping list. Try again in a few minutes.",
+      "invalid_auth": "Family Panel does not accept this code. Copy it again from your profile."
+    },
+    "step": {
+      "reauth_confirm": {
+        "title": "The code has changed",
+        "description": "Family Panel no longer accepts the saved code. Copy the new one from your [profile]({profile_url}).",
+        "data": {
+          "token": "Personal code"
+        },
+        "data_description": {
+          "token": "On [Family Panel]({profile_url}): Profile → Shopping by voice → Copy my code."
+        }
+      },
+      "user": {
+        "title": "Shopping list",
+        "description": "Keeps a Home Assistant to-do list equal to the shopping list of your family on Family Panel.\n\nThe first time the two lists are merged: nothing is deleted.",
+        "data": {
+          "list": "List",
+          "token": "Personal code"
+        },
+        "data_description": {
+          "list": "For example the Alexa shopping list.",
+          "token": "On [Family Panel]({profile_url}): Profile → Shopping by voice → Copy my code."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_sync": {
+        "name": "Last sync"
+      }
+    }
+  }
+}

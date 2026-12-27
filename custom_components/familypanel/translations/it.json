@@ -1,0 +1,43 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Questa lista è già collegata.",
+      "reauth_successful": "Il codice nuovo è salvato."
+    },
+    "error": {
+      "cannot_connect": "Family Panel non risponde, o il tuo account non può modificare la lista della spesa. Riprova tra qualche minuto.",
+      "invalid_auth": "Family Panel non accetta questo codice. Copialo di nuovo dal profilo."
+    },
+    "step": {
+      "reauth_confirm": {
+        "title": "Il codice è cambiato",
+        "description": "Family Panel non accetta più il codice salvato. Copia quello nuovo dal tuo [profilo]({profile_url}).",
+        "data": {
+          "token": "Codice personale"
+        },
+        "data_description": {
+          "token": "Su [Family Panel]({profile_url}): Profilo → Spesa con la voce → Copia il mio codice."
+        }
+      },
+      "user": {
+        "title": "Lista della spesa",
+        "description": "Tiene una lista di Home Assistant uguale alla lista della spesa della tua famiglia su Family Panel.\n\nLa prima volta le due liste si uniscono: non si cancella niente.",
+        "data": {
+          "list": "Lista",
+          "token": "Codice personale"
+        },
+        "data_description": {
+          "list": "Per esempio la lista della spesa di Alexa.",
+          "token": "Su [Family Panel]({profile_url}): Profilo → Spesa con la voce → Copia il mio codice."
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_sync": {
+        "name": "Ultima sincronizzazione"
+      }
+    }
+  }
+}

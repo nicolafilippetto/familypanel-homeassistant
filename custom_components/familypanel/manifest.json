@@ -1,0 +1,15 @@
+{
+  "domain": "familypanel",
+  "name": "Family Panel",
+  "categories": ["productivity_information.shopping_groceries"],
+  "codeowners": ["@nicolafilippetto"],
+  "config_flow": true,
+  "connectivity": ["cloud"],
+  "dependencies": ["todo"],
+  "documentation": "https://github.com/nicolafilippetto/familypanel-homeassistant",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/nicolafilippetto/familypanel-homeassistant/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
